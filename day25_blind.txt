@@ -1,0 +1,5 @@
+Retrieval means finding useful text before the model answers.
+A vector database stores chunks as embeddings.
+Similar questions land close together in that space.
+The retriever grabs the nearest chunks first.
+Then the model reads them and writes a grounded answer.
