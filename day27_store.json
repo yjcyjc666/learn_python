@@ -1,0 +1,10 @@
+{
+  "RAG": 4,
+  "vector": 2,
+  "embeddings": 2,
+  "retrieval": 1,
+  "generation": 1,
+  "检索": 2,
+  "增强": 1,
+  "生成": 1
+}
