@@ -2,7 +2,6 @@ class WordStore:
     def __init__(self,path):
         self.path = path
         self.data = {}
-
     def add(self,words,num):
         self.data[words] = num
     def save(self):
@@ -17,7 +16,7 @@ class WordStore:
         return self.data
 text = open("day27_blind.txt", encoding="utf-8").read()
 words = text.split()
-counts = {}
+counts = {} 
 for w in words:
     counts[w] = counts.get(w,0) + 1
 store = WordStore("day27_store.json")
