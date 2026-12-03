@@ -1,0 +1,74 @@
+{
+  "article.txt": {
+    "行数": 12,
+    "首行": "灭建国 灭大春，灭霸 的 妈妈 灭桂芬"
+  },
+  "article_cn.txt": {
+    "行数": 13,
+    "首行": "灭建国灭大春，灭霸的妈妈灭桂芬"
+  },
+  "article_day13.txt": {
+    "行数": 1,
+    "首行": "变形金刚2里，威震天杀了擎天柱一次，变形金刚3里擎天柱杀了威震天一次，还杀了御天敌一次，变形金刚4里威震天变成了惊破天，变形金刚5里威震天回归，被擎天柱一脚踢飞下落不明。"
+  },
+  "day13_blind.txt": {
+    "行数": 4,
+    "首行": "小美养了一只猫，叫煤球。煤球每天睡了吃，吃了睡，睡了再吃。"
+  },
+  "day14_blind.txt": {
+    "行数": 1,
+    "首行": "peter loves coffee. coffee wakes peter up. tea is fine, but coffee is better. peter drinks three cups of coffee every day. tea time is quiet, but coffee time is code time."
+  },
+  "day15_blind.txt": {
+    "行数": 5,
+    "首行": "rain is falling on the quiet city."
+  },
+  "day16_blind.txt": {
+    "行数": 5,
+    "首行": "the night is quiet and long."
+  },
+  "day17_blind.txt": {
+    "行数": 1,
+    "首行": "Peter loves mountains. The mountains are quiet in the morning. Peter walks with a heavy backpack and feels free. Every trail gives Peter energy. Peter takes photos of rivers, birds, and tall trees. Mountains make Peter strong and calm."
+  },
+  "day18_blind.txt": {
+    "行数": 1,
+    "首行": "The sea is quiet. Waves run to the sand and back. Peter walks by the sea and counts the waves. Gulls fly over the sea. The waves never stop. The sea gives Peter peace."
+  },
+  "day19_blind.txt": {
+    "行数": 1,
+    "首行": "Tom said: the market smells of bread. Mary said: the market hums like a hive. Tom answered: follow the smell, the bread is fresh. Mary smiled: the bread sells fast. Warm bread sells. Fresh bread wins."
+  },
+  "day20_blind.txt": {
+    "行数": 1,
+    "首行": "The morning fog drifted through the tall forest. Birds sang above the quiet river. An old owl watched from a hollow tree. The sun climbed slowly and the forest woke up."
+  },
+  "day21_blind.txt": {
+    "行数": 1,
+    "首行": "The quiet night sky was full of stars. A thin moon hung above the silent hills. An owl flew across the lake, and the water made a soft sound. The stars danced until the sky slowly turned blue."
+  },
+  "day23_blind.txt": {
+    "行数": 1,
+    "首行": "RAG means retrieval augmented generation. A vector database stores embeddings. Retrieval finds the nearest neighbors. Answers come from real documents."
+  },
+  "day24_blind.txt": {
+    "行数": 1,
+    "首行": "Vector databases store embeddings of documents. When a user asks a question, the system finds the most similar passages and sends them to a large language model. This pattern is called retrieval augmented generation."
+  },
+  "day25_blind.txt": {
+    "行数": 5,
+    "首行": "Retrieval means finding useful text before the model answers."
+  },
+  "day26_blind.txt": {
+    "行数": 1,
+    "首行": "Retrieval augmented generation connects a language model to an external knowledge base. The system first converts documents into embeddings. These vectors are stored inside a vector database. At query time the user question is embedded and compared against stored vectors. The most similar chunks are retrieved and passed to the model as context. This grounding step reduces hallucination and keeps answers fresh."
+  },
+  "day27_blind.txt": {
+    "行数": 1,
+    "首行": "RAG vector embeddings RAG retrieval generation vector RAG embeddings 检索 增强 生成 检索 RAG"
+  },
+  "day28_blind.txt": {
+    "行数": 1,
+    "首行": "RAG RAG vector vector chunk chunk 索引 索引 检索 检索 召回 召回 重排 切分"
+  }
+}
