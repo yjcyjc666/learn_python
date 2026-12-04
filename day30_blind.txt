@@ -1,0 +1,2 @@
+RAG RAG vector 检索,增强。检索 切分 索引 2026 LLM
+chunk 召回 重排 向量化。embedding 42 检索
