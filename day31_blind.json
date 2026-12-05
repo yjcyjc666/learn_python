@@ -1,0 +1,31 @@
+{
+  "灭霸": [
+    1,
+    12,
+    [
+      "article.txt"
+    ]
+  ],
+  "检索": [
+    2,
+    4,
+    [
+      "day27_blind.txt",
+      "day28_blind.txt"
+    ]
+  ],
+  "RAG": [
+    3,
+    7,
+    [
+      "day23_blind.txt",
+      "day27_blind.txt",
+      "day28_blind.txt"
+    ]
+  ],
+  "向量": [
+    0,
+    0,
+    []
+  ]
+}
