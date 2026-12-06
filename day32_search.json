@@ -1,0 +1,30 @@
+{
+  "检索 AND RAG": {
+    "文件": [
+      "day27_blind.txt",
+      "day28_blind.txt",
+      "day30_blind.txt"
+    ],
+    "合计次数": 15
+  },
+  "检索 OR RAG": {
+    "文件": [
+      "day23_blind.txt",
+      "day27_blind.txt",
+      "day28_blind.txt",
+      "day30_blind.txt"
+    ],
+    "合计次数": 16
+  },
+  "灭霸 AND 妈妈": {
+    "文件": [
+      "article.txt",
+      "article_cn.txt"
+    ],
+    "合计次数": 27
+  },
+  "灭霸 AND 检索": {
+    "文件": [],
+    "合计次数": 0
+  }
+}
