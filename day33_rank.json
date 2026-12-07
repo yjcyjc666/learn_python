@@ -1,0 +1,52 @@
+{
+  "检索 RAG": {
+    "排名": [
+      [
+        "day27_blind.txt",
+        6
+      ],
+      [
+        "day30_blind.txt",
+        5
+      ],
+      [
+        "day28_blind.txt",
+        4
+      ],
+      [
+        "day23_blind.txt",
+        1
+      ]
+    ],
+    "命中文件数": 4
+  },
+  "检索 RAG 灭霸": {
+    "排名": [
+      [
+        "article_cn.txt",
+        13
+      ],
+      [
+        "article.txt",
+        12
+      ],
+      [
+        "day27_blind.txt",
+        6
+      ],
+      [
+        "day30_blind.txt",
+        5
+      ],
+      [
+        "day28_blind.txt",
+        4
+      ],
+      [
+        "day23_blind.txt",
+        1
+      ]
+    ],
+    "命中文件数": 6
+  }
+}
